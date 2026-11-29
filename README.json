@@ -48,7 +48,7 @@
             "open_issues": 788,
             "owner": "NVIDIA",
             "repo": "cuml",
-            "stars": 5329,
+            "stars": 5330,
             "topics": [
               "cuda",
               "gpu",
@@ -206,7 +206,7 @@
                 "open_issues": 1176,
                 "owner": "BVLC",
                 "repo": "caffe",
-                "stars": 34547,
+                "stars": 34548,
                 "topics": [
                   "deep-learning",
                   "machine-learning",
@@ -231,7 +231,7 @@
                 "open_issues": 699,
                 "owner": "Theano",
                 "repo": "Theano",
-                "stars": 10015,
+                "stars": 10016,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:23.898Z"
@@ -261,11 +261,11 @@
                 "id": 10744183,
                 "language": "Go",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T10:49:23Z",
+                "last_commit": "2026-11-29T09:11:03Z",
                 "open_issues": 486,
                 "owner": "netdata",
                 "repo": "netdata",
-                "stars": 81675,
+                "stars": 81691,
                 "topics": [
                   "ai",
                   "anomaly-detection",
@@ -420,10 +420,10 @@
                 "language": "Python",
                 "license": "BSD-3-Clause",
                 "last_commit": "2024-12-17T17:30:35Z",
-                "open_issues": 372,
+                "open_issues": 371,
                 "owner": "httpie",
                 "repo": "cli",
-                "stars": 38766,
+                "stars": 38773,
                 "topics": [
                   "api",
                   "api-client",
@@ -465,7 +465,7 @@
                 "open_issues": 9,
                 "owner": "reorx",
                 "repo": "httpstat",
-                "stars": 6222,
+                "stars": 6223,
                 "topics": [
                   "cli",
                   "curl",
@@ -492,7 +492,7 @@
                 "open_issues": 42,
                 "owner": "asciimoo",
                 "repo": "wuzz",
-                "stars": 10745,
+                "stars": 10746,
                 "topics": [
                   "cli",
                   "curl",
@@ -521,7 +521,7 @@
                 "open_issues": 159,
                 "owner": "vi",
                 "repo": "websocat",
-                "stars": 8765,
+                "stars": 8764,
                 "topics": [
                   "cli",
                   "command-line",
@@ -558,10 +558,10 @@
                 "language": "Python",
                 "license": "GPL-2.0",
                 "last_commit": "2026-09-04T16:57:01Z",
-                "open_issues": 177,
+                "open_issues": 178,
                 "owner": "virt-manager",
                 "repo": "virt-manager",
-                "stars": 3318,
+                "stars": 3320,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:23.898Z"
@@ -621,10 +621,10 @@
                 "language": "Rust",
                 "license": null,
                 "last_commit": "2026-11-28T11:19:58Z",
-                "open_issues": 201,
+                "open_issues": 203,
                 "owner": "cloud-hypervisor",
                 "repo": "cloud-hypervisor",
-                "stars": 6593,
+                "stars": 6597,
                 "topics": [
                   "cloud-workloads",
                   "kvm",
@@ -650,7 +650,7 @@
                 "open_issues": 4,
                 "owner": "xen-project",
                 "repo": "xen",
-                "stars": 864,
+                "stars": 865,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:23.898Z"
@@ -671,7 +671,7 @@
                 "open_issues": 328,
                 "owner": "ganeti",
                 "repo": "ganeti",
-                "stars": 590,
+                "stars": 589,
                 "topics": [
                   "haskell",
                   "kvm",
@@ -754,7 +754,7 @@
                 "open_issues": 1176,
                 "owner": "BVLC",
                 "repo": "caffe",
-                "stars": 34547,
+                "stars": 34548,
                 "topics": [
                   "deep-learning",
                   "machine-learning",
@@ -779,7 +779,7 @@
                 "open_issues": 699,
                 "owner": "Theano",
                 "repo": "Theano",
-                "stars": 10015,
+                "stars": 10016,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:23.898Z"
@@ -931,7 +931,7 @@
                 "open_issues": 788,
                 "owner": "NVIDIA",
                 "repo": "cuml",
-                "stars": 5329,
+                "stars": 5330,
                 "topics": [
                   "cuda",
                   "gpu",
@@ -1060,7 +1060,7 @@
                 "open_issues": 1176,
                 "owner": "BVLC",
                 "repo": "caffe",
-                "stars": 34547,
+                "stars": 34548,
                 "topics": [
                   "deep-learning",
                   "machine-learning",
@@ -1085,7 +1085,7 @@
                 "open_issues": 699,
                 "owner": "Theano",
                 "repo": "Theano",
-                "stars": 10015,
+                "stars": 10016,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:23.898Z"
@@ -1102,11 +1102,11 @@
                 "id": 108102826,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T11:49:45Z",
-                "open_issues": 976,
+                "last_commit": "2026-11-29T10:19:07Z",
+                "open_issues": 979,
                 "owner": "carla-simulator",
                 "repo": "carla",
-                "stars": 14721,
+                "stars": 14726,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -1268,7 +1268,7 @@
                 "open_issues": 1176,
                 "owner": "BVLC",
                 "repo": "caffe",
-                "stars": 34547,
+                "stars": 34548,
                 "topics": [
                   "deep-learning",
                   "machine-learning",
@@ -1293,7 +1293,7 @@
                 "open_issues": 699,
                 "owner": "Theano",
                 "repo": "Theano",
-                "stars": 10015,
+                "stars": 10016,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:23.898Z"
@@ -1310,11 +1310,11 @@
                 "id": 108102826,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T11:49:45Z",
-                "open_issues": 976,
+                "last_commit": "2026-11-29T10:19:07Z",
+                "open_issues": 979,
                 "owner": "carla-simulator",
                 "repo": "carla",
-                "stars": 14721,
+                "stars": 14726,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -1561,7 +1561,7 @@
                 "open_issues": 1176,
                 "owner": "BVLC",
                 "repo": "caffe",
-                "stars": 34547,
+                "stars": 34548,
                 "topics": [
                   "deep-learning",
                   "machine-learning",
@@ -1586,7 +1586,7 @@
                 "open_issues": 699,
                 "owner": "Theano",
                 "repo": "Theano",
-                "stars": 10015,
+                "stars": 10016,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:23.898Z"
@@ -1670,7 +1670,7 @@
                 "open_issues": 0,
                 "owner": "NVIDIA",
                 "repo": "nvidia-docker",
-                "stars": 17639,
+                "stars": 17638,
                 "topics": [
                   "cuda",
                   "docker",
@@ -1693,10 +1693,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-25T02:16:17Z",
-                "open_issues": 831,
+                "open_issues": 833,
                 "owner": "NVIDIA",
                 "repo": "cutlass",
-                "stars": 10784,
+                "stars": 10783,
                 "topics": [
                   "cpp",
                   "cuda",
@@ -1813,7 +1813,7 @@
                 "open_issues": 788,
                 "owner": "NVIDIA",
                 "repo": "cuml",
-                "stars": 5329,
+                "stars": 5330,
                 "topics": [
                   "cuda",
                   "gpu",
@@ -2170,7 +2170,7 @@
                 "open_issues": 0,
                 "owner": "NVIDIA",
                 "repo": "nvidia-docker",
-                "stars": 17639,
+                "stars": 17638,
                 "topics": [
                   "cuda",
                   "docker",
@@ -2209,7 +2209,7 @@
                 "open_issues": 400,
                 "owner": "KhronosGroup",
                 "repo": "Vulkan-Docs",
-                "stars": 3380,
+                "stars": 3378,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:23.898Z"
@@ -2230,7 +2230,7 @@
                 "open_issues": 789,
                 "owner": "microsoft",
                 "repo": "DirectXShaderCompiler",
-                "stars": 3707,
+                "stars": 3709,
                 "topics": [
                   "directx-shader-compiler",
                   "dxil",
@@ -2338,7 +2338,7 @@
                 "open_issues": 29,
                 "owner": "KhronosGroup",
                 "repo": "Vulkan-Hpp",
-                "stars": 3825,
+                "stars": 3826,
                 "topics": [
                   "cpp",
                   "vulkan"
@@ -2358,11 +2358,11 @@
                 "id": 106558568,
                 "language": "C++",
                 "license": "Zlib",
-                "last_commit": "2026-11-28T13:31:33Z",
-                "open_issues": 260,
+                "last_commit": "2026-11-29T10:06:57Z",
+                "open_issues": 258,
                 "owner": "doitsujin",
                 "repo": "dxvk",
-                "stars": 18605,
+                "stars": 18609,
                 "topics": [
                   "d3d11",
                   "d3d9",
@@ -2464,10 +2464,10 @@
                 "language": "C",
                 "license": "LGPL-2.1",
                 "last_commit": "2026-11-25T14:49:28Z",
-                "open_issues": 336,
+                "open_issues": 323,
                 "owner": "HansKristian-Work",
                 "repo": "vkd3d-proton",
-                "stars": 3061,
+                "stars": 3063,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:23.898Z"
@@ -2488,7 +2488,7 @@
                 "open_issues": 1210,
                 "owner": "ocornut",
                 "repo": "imgui",
-                "stars": 77276,
+                "stars": 77285,
                 "topics": [
                   "api",
                   "cplusplus",
@@ -2525,7 +2525,7 @@
                 "open_issues": 83,
                 "owner": "ash-rs",
                 "repo": "ash",
-                "stars": 2392,
+                "stars": 2391,
                 "topics": [
                   "gamedev",
                   "rust",
@@ -2550,7 +2550,7 @@
                 "open_issues": 331,
                 "owner": "gfx-rs",
                 "repo": "gfx",
-                "stars": 5395,
+                "stars": 5394,
                 "topics": [
                   "dx11",
                   "dx12",
@@ -2623,7 +2623,7 @@
                 "open_issues": 250,
                 "owner": "isocpp",
                 "repo": "CppCoreGuidelines",
-                "stars": 45502,
+                "stars": 45505,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:23.898Z"
@@ -2701,7 +2701,7 @@
                 "id": 111860063,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T15:44:47Z",
+                "last_commit": "2026-11-29T16:26:36Z",
                 "open_issues": 226,
                 "owner": "googleapis",
                 "repo": "google-cloud-cpp",
@@ -2741,7 +2741,7 @@
                 "open_issues": 1066,
                 "owner": "microsoft",
                 "repo": "vcpkg",
-                "stars": 27651,
+                "stars": 27658,
                 "topics": [
                   "c",
                   "cmake",
@@ -2773,7 +2773,7 @@
                 "open_issues": 349,
                 "owner": "mono",
                 "repo": "CppSharp",
-                "stars": 3410,
+                "stars": 3411,
                 "topics": [
                   "bindings",
                   "bridge",
@@ -2878,11 +2878,11 @@
                 "id": 26038648,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T14:33:32Z",
-                "open_issues": 56,
+                "last_commit": "2026-11-28T16:34:28Z",
+                "open_issues": 57,
                 "owner": "gabime",
                 "repo": "spdlog",
-                "stars": 29844,
+                "stars": 29849,
                 "topics": [
                   "cpp",
                   "cpp11",
@@ -2922,7 +2922,7 @@
                 "open_issues": 155,
                 "owner": "iluwatar",
                 "repo": "java-design-patterns",
-                "stars": 94913,
+                "stars": 94910,
                 "topics": [
                   "awesome-list",
                   "design-patterns",
@@ -2948,11 +2948,11 @@
                 "id": 7508411,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T15:53:24Z",
+                "last_commit": "2026-11-28T21:05:06Z",
                 "open_issues": 11,
                 "owner": "ReactiveX",
                 "repo": "RxJava",
-                "stars": 48144,
+                "stars": 48146,
                 "topics": [
                   "flow",
                   "java",
@@ -2974,8 +2974,8 @@
                 "id": 20300177,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T01:34:06Z",
-                "open_issues": 777,
+                "last_commit": "2026-11-28T21:24:52Z",
+                "open_issues": 778,
                 "owner": "google",
                 "repo": "guava",
                 "stars": 51932,
@@ -3002,7 +3002,7 @@
                 "open_issues": 2111,
                 "owner": "alibaba",
                 "repo": "fastjson",
-                "stars": 25546,
+                "stars": 25547,
                 "topics": [
                   "android",
                   "best-performance",
@@ -3077,7 +3077,7 @@
                 "open_issues": 31,
                 "owner": "microsoft",
                 "repo": "pylance-release",
-                "stars": 2171,
+                "stars": 2172,
                 "topics": [
                   "code-analysis",
                   "language-server",
@@ -3103,7 +3103,7 @@
                 "open_issues": 422,
                 "owner": "microsoft",
                 "repo": "pyright",
-                "stars": 15766,
+                "stars": 15768,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:23.898Z"
@@ -3121,7 +3121,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-11T15:41:19Z",
-                "open_issues": 500,
+                "open_issues": 501,
                 "owner": "aws",
                 "repo": "chalice",
                 "stars": 11060,
@@ -3153,10 +3153,10 @@
                 "language": "Python",
                 "license": "BSD-3-Clause",
                 "last_commit": "2024-12-17T17:30:35Z",
-                "open_issues": 372,
+                "open_issues": 371,
                 "owner": "httpie",
                 "repo": "cli",
-                "stars": 38766,
+                "stars": 38773,
                 "topics": [
                   "api",
                   "api-client",
@@ -3194,11 +3194,11 @@
                 "id": 79510167,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-26T16:57:37Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-29T16:23:53Z",
+                "open_issues": 4,
                 "owner": "pypa",
                 "repo": "pipenv",
-                "stars": 25020,
+                "stars": 25021,
                 "topics": [
                   "packaging",
                   "pip",
@@ -3222,10 +3222,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-07-01T08:19:02Z",
-                "open_issues": 232,
+                "open_issues": 233,
                 "owner": "google",
                 "repo": "python-fire",
-                "stars": 28230,
+                "stars": 28228,
                 "topics": [
                   "cli",
                   "python"
@@ -3246,7 +3246,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-28T10:59:41Z",
-                "open_issues": 289,
+                "open_issues": 290,
                 "owner": "bottlepy",
                 "repo": "bottle",
                 "stars": 8803,
@@ -3276,7 +3276,7 @@
                 "open_issues": 169,
                 "owner": "sanic-org",
                 "repo": "sanic",
-                "stars": 18638,
+                "stars": 18637,
                 "topics": [
                   "api-server",
                   "asgi",
@@ -3307,7 +3307,7 @@
                 "open_issues": 415,
                 "owner": "microsoft",
                 "repo": "nni",
-                "stars": 14368,
+                "stars": 14369,
                 "topics": [
                   "automated-machine-learning",
                   "automl",
@@ -3345,8 +3345,8 @@
                 "id": 5888353,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T15:16:27Z",
-                "open_issues": 198,
+                "last_commit": "2026-11-29T04:02:48Z",
+                "open_issues": 196,
                 "owner": "spotify",
                 "repo": "luigi",
                 "stars": 18796,
@@ -3373,10 +3373,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-27T22:17:19Z",
-                "open_issues": 17,
+                "open_issues": 18,
                 "owner": "locustio",
                 "repo": "locust",
-                "stars": 28313,
+                "stars": 28314,
                 "topics": [
                   "benchmarking",
                   "http",
@@ -3409,7 +3409,7 @@
                 "open_issues": 278,
                 "owner": "explosion",
                 "repo": "spaCy",
-                "stars": 34095,
+                "stars": 34098,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -3533,10 +3533,10 @@
                 "language": "Scala",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T15:08:05Z",
-                "open_issues": 481,
+                "open_issues": 483,
                 "owner": "playframework",
                 "repo": "playframework",
-                "stars": 12626,
+                "stars": 12625,
                 "topics": [
                   "framework",
                   "hacktoberfest",
@@ -3565,8 +3565,8 @@
                 "id": 7035651,
                 "language": "Scala",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T11:33:01Z",
-                "open_issues": 1816,
+                "last_commit": "2026-11-28T17:08:03Z",
+                "open_issues": 1820,
                 "owner": "scala",
                 "repo": "scala3",
                 "stars": 6340,
@@ -3980,7 +3980,7 @@
                 "open_issues": 45,
                 "owner": "dmlc",
                 "repo": "MXNet.jl",
-                "stars": 368,
+                "stars": 369,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:36:23.898Z"
@@ -3998,7 +3998,7 @@
                 "language": "Julia",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T20:16:21Z",
-                "open_issues": 486,
+                "open_issues": 487,
                 "owner": "JuliaStats",
                 "repo": "Distributions.jl",
                 "stars": 1205,
@@ -4063,7 +4063,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:25:25.148Z",
+    "last_updated": "2026-11-29T16:31:52.177Z",
     "original_repository_info": {
       "archived": false,
       "description": "Parallel Computing Guide",
